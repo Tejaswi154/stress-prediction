@@ -1,43 +1,27 @@
-Stress Prediction using Machine Learning & SHAP
+# Stress Prediction using Machine Learning & SHAP
 
-This project predicts daily stress levels using a Random Forest classifier. The aim is to identify high-stress days while keeping the model easy to understand.
+This project predicts daily stress levels using a Random Forest classifier. The aim is to detect high-stress days while keeping the model understandable.
 
-Along with model performance, this project focuses on explaining the predictions. SHAP is used to show which features influence stress levels, both overall and for individual predictions.
+SHAP is used to explain which features influence the predictions, both at an overall level and for individual cases.
 
-Project Overview
+## Overview
+- Predicts daily stress levels
+- Focuses on recall to avoid missing stress cases
+- Handles class imbalance using class weights
+- Uses SHAP for model explainability
 
-Predicts daily stress levels using machine learning
+## Features
+- Rolling window feature engineering
+- Precision, recall, F1-score, and ROC-AUC evaluation
+- Global and local SHAP explanations
 
-Higher priority given to recall to avoid missing stress cases
-
-Class imbalance handled using class weights
-
-SHAP used to explain model decisions
-
-Key Features
-
-Feature engineering using rolling window statistics
-
-Model evaluation using precision, recall, F1-score, and ROC-AUC
-
-Global and individual SHAP explanations
-
-Simple and interpretable approach
-
-Dataset
-
+## Dataset
 https://www.kaggle.com/datasets/swadeshi/stress-detection-dataset
 
-Tech Stack
-
-Python
-
-Scikit-learn
-
-SHAP
-
-Pandas
-
-NumPy
-
-Matplotlib
+## Tech Stack
+- Python
+- Scikit-learn
+- SHAP
+- Pandas
+- NumPy
+- Matplotlib
